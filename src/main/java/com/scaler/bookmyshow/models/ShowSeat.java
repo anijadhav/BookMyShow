@@ -1,8 +1,6 @@
 package com.scaler.bookmyshow.models;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.ManyToOne;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -15,6 +13,7 @@ public class ShowSeat extends BaseModel{
     private Show show;
     @ManyToOne
     private Seat seat;
-    @ManyToOne
+    @ElementCollection
+    @Enumerated(EnumType.ORDINAL)
     private ShowSeatState state;
 }

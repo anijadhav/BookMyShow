@@ -1,7 +1,6 @@
 package com.scaler.bookmyshow.models;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.ManyToOne;
+import jakarta.persistence.*;
 import lombok.Data;
 import lombok.Getter;
 import lombok.Setter;
@@ -13,12 +12,14 @@ import java.util.Date;
 @Setter
 public class Payment extends BaseModel{
 
-    @ManyToOne
+    @ElementCollection
+    @Enumerated(EnumType.ORDINAL)
     private PaymentMethod paymentMethod;
     private Date dateOfPayment;
     private double amount;
     private String referenceId;
-    @ManyToOne
+    @ElementCollection
+    @Enumerated(EnumType.ORDINAL)
     private PaymentStatus paymentStatus;
     private Ticket ticket;
 
