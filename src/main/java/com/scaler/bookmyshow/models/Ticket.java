@@ -19,7 +19,6 @@ public class Ticket extends BaseModel{
     private List<ShowSeat>showSeats;
     private double totalAmount;
 
-    @ElementCollection
     @Enumerated(EnumType.ORDINAL)
     private TicketStatus ticketStatus;
 

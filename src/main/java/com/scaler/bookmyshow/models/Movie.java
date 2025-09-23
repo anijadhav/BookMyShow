@@ -16,7 +16,8 @@ public class Movie extends BaseModel{
     private String name;
     @ManyToMany
     private List<Actor> actors;
-    @ManyToMany
+    @ElementCollection
+    @Enumerated(EnumType.ORDINAL)
     private List<Feature> moviewFeatures;
     @ElementCollection
     @Enumerated(EnumType.ORDINAL)

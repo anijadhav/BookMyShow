@@ -11,7 +11,7 @@ import lombok.Setter;
 public class ShowSeatType extends BaseModel{
     @ManyToOne
     private Show show;
-    @ElementCollection
+
     @Enumerated(EnumType.ORDINAL)
     private SeatType seatType;
     private double price;

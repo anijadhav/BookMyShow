@@ -12,13 +12,12 @@ import java.util.Date;
 @Setter
 public class Payment extends BaseModel{
 
-    @ElementCollection
     @Enumerated(EnumType.ORDINAL)
     private PaymentMethod paymentMethod;
     private Date dateOfPayment;
     private double amount;
     private String referenceId;
-    @ElementCollection
+
     @Enumerated(EnumType.ORDINAL)
     private PaymentStatus paymentStatus;
     private Ticket ticket;
